@@ -45,6 +45,7 @@ If you have any repos you think should be enlisted here, open an issue NOW!
 | [bradtraversy: design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) | 🟢🟢🟢🟢 |
 | [MakeContributions/markdown-dungeon](https://github.com/MakeContributions/markdown-dungeon) | 🟢🟢🟢 |
 | [treehouse: cheatsheets](https://github.com/treehouse/cheatsheets) | 🟢🟢🟢 |
+| [Prism · local accessibility and translation testing](https://github.com/ThamaraiselvanS2005/prism) | 🟢🟢🟢 |
 
  > ## So far, this is in progress...
 
