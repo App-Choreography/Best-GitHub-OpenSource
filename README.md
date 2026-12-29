@@ -47,8 +47,6 @@ If you have any repos you think should be enlisted here, open an issue NOW!
 | [treehouse: cheatsheets](https://github.com/treehouse/cheatsheets) | 🟢🟢🟢 |
 | [Prism · local accessibility and translation testing](https://github.com/ThamaraiselvanS2005/prism) | 🟢🟢🟢 |
 
- > ## So far, this is in progress...
-
 ### How you can contribute:
 Open an issue, with your repos!
 
